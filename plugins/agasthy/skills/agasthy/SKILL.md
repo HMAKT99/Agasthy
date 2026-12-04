@@ -4,6 +4,7 @@ description: Answer questions about this developer machine with real data from A
 homepage: https://github.com/HMAKT99/Agasthy
 version: 0.1.11
 license: Apache-2.0
+compatibility: Requires the agasthy CLI on PATH (macOS, Linux, Windows); repo and package data need an AGASTHY app scan.
 platforms: [macos, linux, windows]
 metadata:
   {
